@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace = "com.example.ttrs"
+    namespace = "com.ead.ttrs"
     compileSdk = 33
 
     defaultConfig {
-        applicationId = "com.example.ttrs"
+        applicationId = "com.ead.ttrs"
         minSdk = 24
         targetSdk = 33
         versionCode = 1
