@@ -1,15 +1,29 @@
 <resources>
     <string name="app_name">TTRS</string>
 
-    <!-- Login Labels -->
+    <!-- Login -->
 
-    <string name="header_login">Login</string>
+    <string name="login">Login</string>
     <string name="btn_login">LOGIN</string>
 
     <string name="lbl_username">Username</string>
     <string name="lbl_password">Password</string>
 
-    <!-- User Helper Texts -->
-    <string name="desc_username">Enter username</string>
-    <string name="desc_password">Enter password</string>
+    <string name="desc_username">Username</string>
+    <string name="desc_password">Password</string>
+
+    <string name="desc_no_account">Don\'t have an account?</string>
+
+    <!-- Signup -->
+
+    <string name="signup">Signup</string>
+    <string name="btn_signup">SIGNUP</string>
+
+    <string name="desc_firstname">First Name</string>
+    <string name="desc_lastname">Last Name</string>
+
+    <string name="desc_phone">Mobile Number</string>
+
+    <string name="desc_have_account">Have an account?</string>
+
 </resources>
