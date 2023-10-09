@@ -26,4 +26,8 @@
 
     <string name="desc_have_account">Have an account?</string>
 
+    <string name="lbl_reservationDate">Date</string>
+    <string name="btn_reservation_submit">Submit</string>
+    <string name="btn_all_reservations">Submit</string>
+
 </resources>
