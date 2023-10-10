@@ -1,6 +1,10 @@
 <resources>
     <string name="app_name">TTRS</string>
 
+    <!-- Global buttons -->
+    <string name="btn_submit">SUBMIT</string>
+
+
     <!-- Login -->
 
     <string name="login">Login</string>
@@ -25,5 +29,10 @@
     <string name="desc_phone">Mobile Number</string>
 
     <string name="desc_have_account">Have an account?</string>
+
+    <!-- Reservation -->
+
+    <string name="lbl_reservationDate">Date</string>
+    <string name="btn_all_reservations">ALL RESERVATIONS</string>
 
 </resources>

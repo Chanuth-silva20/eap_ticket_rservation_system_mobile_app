@@ -63,6 +63,7 @@
                     android:id="@+id/inp_password"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
+                    android:inputType="textPassword"
                     android:drawableLeft="@drawable/pswd"
                     android:drawablePadding="15dp"
                     android:ems="10"
