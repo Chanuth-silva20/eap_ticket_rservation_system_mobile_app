@@ -23,6 +23,7 @@ public class SignupActivity extends AppCompatActivity {
         txtLastname = findViewById(R.id.inp_lastname);
         txtUsername = findViewById(R.id.inp_username);
         txtPassword = findViewById(R.id.inp_password);
+        lblLogin = findViewById(R.id.lbl_login);
         btnSignup = findViewById(R.id.btn_singup);
 
         btnSignup.setOnClickListener(view -> signup());
