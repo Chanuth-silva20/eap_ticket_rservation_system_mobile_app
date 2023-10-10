@@ -34,5 +34,6 @@
 
     <string name="lbl_reservationDate">Date</string>
     <string name="btn_all_reservations">ALL RESERVATIONS</string>
+    <string name="btn_reserve">RESERVE TICKET</string>
 
 </resources>
